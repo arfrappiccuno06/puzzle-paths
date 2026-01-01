@@ -1,0 +1,38 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Assignment-specific files (not for portfolio)
+a2_starter_tests.py
+a2_pyta_config.py
+play_expression_tree_puzzle.py
+play_word_ladder_bfs.py
+play_word_ladder_dfs.py
+experiment.py
+
+# Generated visualization files
+*.png
+tree_for_game.png
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
